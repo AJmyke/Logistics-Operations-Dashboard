@@ -43,3 +43,8 @@ The goal was to build a **data-driven dashboard** that enables logistics manager
 
 ## 🧠 Outcome Summary
 This project demonstrates end-to-end analytics capability from data modeling and DAX computation to dashboard storytelling and operational impact. It showcases strong analytical, visualization, and business translation skills, aligning with data analyst, BI developer, and operations analytics roles.
+
+---
+
+## Live Dashboard
+🔗 [View Power BI Report](https://app.powerbi.com/view?r=eyJrIjoiNTgzZThiZjAtOWIzMi00MzcyLWFmYzgtNDNkNTNmMTdkMGM4IiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9)
